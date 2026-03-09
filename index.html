@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="EduCore – Smart Notes for Students. Free NCERT study notes for Class 11 and Class 12 Commerce students covering Accountancy, Economics, Business Studies, and Mathematics." />
+  <title>EduCore – Smart Notes for Students</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231a6fc4'/><text y='24' x='4' font-size='22'>📚</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════
+     HEADER / NAV
+════════════════════════════════════════ -->
+  <header>
+    <div class="container">
+      <nav class="nav-inner">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+          <div class="logo-icon">📚</div>
+          Edu<span>Core</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="subjects.html">Subjects</a>
+          <a href="notes.html">Notes</a>
+          <a href="about.html">About</a>
+        </div>
+
+        <!-- Desktop Search -->
+        <div id="searchWrap" style="position:relative;">
+          <div class="nav-search" id="navSearchBox">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search notes, subjects…" autocomplete="off" />
+          </div>
+          <div id="searchResults" class="search-results-dropdown"
+            style="position:absolute;top:calc(100% + 8px);left:0;right:0;"></div>
+        </div>
+
+        <!-- Dark Mode Toggle -->
+        <button class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+
+        <!-- Hamburger (mobile) -->
+        <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu" style="display:none;">
+      <a href="index.html">🏠 Home</a>
+      <a href="subjects.html">📚 Subjects</a>
+      <a href="notes.html">📖 Notes</a>
+      <a href="about.html">ℹ️ About</a>
+      <div class="mobile-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" id="mobileSearchInput" placeholder="Search notes…" autocomplete="off" />
+      </div>
+      <div id="mobileSearchResults"></div>
+      <button class="dark-toggle" style="align-self:flex-start;margin-top:6px;"
+        aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════
+     HERO SECTION
+════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Content -->
+        <div class="hero-content">
+          <div class="hero-tag">🎓 Free Study Notes — Class 11 &amp; 12</div>
+          <h1>
+            Learn Faster with<br />
+            <span class="highlight">Smart Notes</span>
+          </h1>
+          <p class="hero-desc">
+            Access chapter-wise NCERT-aligned study notes for Commerce students.
+            Accountancy, Economics, Business Studies &amp; Mathematics — all in one place, always free.
+          </p>
+          <div class="hero-btns">
+            <a href="notes.html?class=11" class="btn btn-primary">
+              📗 Class 11 Notes
+            </a>
+            <a href="notes.html?class=12" class="btn btn-outline">
+              📘 Class 12 Notes
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>4+</strong>
+              <span>Subjects</span>
+            </div>
+            <div class="hero-stat">
+              <strong>50+</strong>
+              <span>Chapters</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Free</strong>
+              <span>Always</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="hero-visual">
+          <div class="hero-card-stack">
+            <div class="hcard">
+              <div class="hcard-icon">📒</div>
+              <h4>Accountancy Notes</h4>
+              <p>Journal, Ledger &amp; Trial Balance</p>
+              <span class="hcard-tag">Class 11</span>
+            </div>
+            <div class="hcard">
+              <div class="hcard-icon">📈</div>
+              <h4>Economics</h4>
+              <p>Demand, Supply &amp; Market Equilibrium</p>
+              <span class="hcard-tag">Class 12</span>
+            </div>
+            <div class="hcard">
+              <div class="hcard-icon">🏢</div>
+              <h4>Business Studies</h4>
+              <p>Management &amp; Marketing Concepts</p>
+              <span class="hcard-tag">Class 11 &amp; 12</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+     FEATURES STRIP
+════════════════════════════════════════ -->
+  <div class="features-strip">
+    <div class="container">
+      <div class="features-strip-inner">
+        <div class="strip-item"><span>📄</span><span>NCERT Aligned Notes</span></div>
+        <div class="strip-item"><span>📥</span><span>Free PDF Downloads</span></div>
+        <div class="strip-item"><span>🌙</span><span>Dark Mode Supported</span></div>
+        <div class="strip-item"><span>📱</span><span>Mobile Friendly</span></div>
+        <div class="strip-item"><span>🔍</span><span>Smart Search</span></div>
+        <div class="strip-item"><span>✅</span><span>100% Free</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+     FEATURED SUBJECTS
+════════════════════════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center animate-on-scroll">
+        <span class="badge">📚 Featured Subjects</span>
+        <h2 class="section-title">Subjects Available</h2>
+        <p class="section-subtitle">
+          Comprehensive chapter-wise notes crafted specifically for Class 11 &amp; 12 Commerce board students.
+        </p>
+      </div>
+
+      <div class="subjects-grid">
+        <!-- Accountancy -->
+        <div class="subject-card animate-on-scroll" style="animation-delay:0.05s;" data-class="both"
+          onclick="window.location.href='notes.html?subject=accountancy'">
+          <div class="subject-icon icon-acc">📒</div>
+          <h3>Accountancy</h3>
+          <p>From basic journal entries to advanced partnership accounts and company final accounts.</p>
+          <div class="subject-meta">
+            <span>📄 15 Chapters</span>
+            <span>⭐ Most Popular</span>
+          </div>
+          <a href="notes.html?subject=accountancy" class="btn btn-primary btn-sm">View Notes →</a>
+        </div>
+
+        <!-- Economics -->
+        <div class="subject-card animate-on-scroll" style="animation-delay:0.10s;" data-class="both"
+          onclick="window.location.href='notes.html?subject=economics'">
+          <div class="subject-icon icon-eco">📈</div>
+          <h3>Economics</h3>
+          <p>Microeconomics and Macroeconomics including demand, supply, national income and money.</p>
+          <div class="subject-meta">
+            <span>📄 14 Chapters</span>
+            <span>⭐ High Demand</span>
+          </div>
+          <a href="notes.html?subject=economics" class="btn btn-primary btn-sm">View Notes →</a>
+        </div>
+
+        <!-- Business Studies -->
+        <div class="subject-card animate-on-scroll" style="animation-delay:0.15s;" data-class="both"
+          onclick="window.location.href='notes.html?subject=business'">
+          <div class="subject-icon icon-bst">🏢</div>
+          <h3>Business Studies</h3>
+          <p>Management principles, marketing management, consumer protection and financial management.</p>
+          <div class="subject-meta">
+            <span>📄 12 Chapters</span>
+            <span>⭐ Important</span>
+          </div>
+          <a href="notes.html?subject=business" class="btn btn-primary btn-sm">View Notes →</a>
+        </div>
+
+        <!-- Mathematics -->
+        <div class="subject-card animate-on-scroll" style="animation-delay:0.20s;" data-class="both"
+          onclick="window.location.href='notes.html?subject=maths'">
+          <div class="subject-icon icon-math">➕</div>
+          <h3>Mathematics</h3>
+          <p>Sets, relations, trigonometry, calculus, linear programming and probability concepts.</p>
+          <div class="subject-meta">
+            <span>📄 16 Chapters</span>
+            <span>⭐ Scoring</span>
+          </div>
+          <a href="notes.html?subject=maths" class="btn btn-primary btn-sm">View Notes →</a>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top:40px;">
+        <a href="subjects.html" class="btn btn-outline">Browse All Subjects →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+     HOW IT WORKS
+════════════════════════════════════════ -->
+  <section class="section" style="background: var(--hero-grad-1);">
+    <div class="container">
+      <div class="text-center animate-on-scroll">
+        <span class="badge">🚀 How It Works</span>
+        <h2 class="section-title">Start Learning in 3 Simple Steps</h2>
+        <p class="section-subtitle">Getting your study notes has never been easier.</p>
+      </div>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:28px; margin-top:16px;">
+        <div class="subject-card animate-on-scroll text-center" style="animation-delay:0.05s;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">🎯</div>
+          <h3 style="margin-bottom:10px;">Choose Your Class</h3>
+          <p>Select Class 11 or Class 12 from the home page. Filter by subject to narrow down your search quickly.</p>
+        </div>
+        <div class="subject-card animate-on-scroll text-center" style="animation-delay:0.12s;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">📖</div>
+          <h3 style="margin-bottom:10px;">Pick a Subject</h3>
+          <p>Browse the subjects page. Each subject shows all available chapters with clear descriptions and tags.</p>
+        </div>
+        <div class="subject-card animate-on-scroll text-center" style="animation-delay:0.18s;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">📥</div>
+          <h3 style="margin-bottom:10px;">Download or Read</h3>
+          <p>Download a free PDF to study offline, or read the chapter notes directly in your browser anytime.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════ -->
+  <section style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); padding: 60px 0;">
+    <div class="container text-center">
+      <h2
+        style="font-family:'Poppins',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; margin-bottom:14px;">
+        Ready to Score Better? 🚀
+      </h2>
+      <p style="color:rgba(255,255,255,0.85); font-size:1rem; max-width:500px; margin:0 auto 30px;">
+        Join thousands of students who use EduCore notes to prepare smarter for their board exams.
+      </p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="notes.html" class="btn" style="background:#fff; color:var(--primary-dark);">📖 Start Studying Now</a>
+        <a href="subjects.html" class="btn"
+          style="background:rgba(255,255,255,0.15); color:#fff; border:2px solid rgba(255,255,255,0.4);">📚 View All
+          Subjects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color:#fff;">
+            <div class="logo-icon">📚</div>
+            Edu<span>Core</span>
+          </a>
+          <p>Smart, free, and comprehensive study notes for Class 11 &amp; 12 Commerce students. Learn smarter, not
+            harder.</p>
+          <div class="social-links" style="margin-top:18px;">
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="Instagram">📸</a>
+            <a href="#" class="social-link" title="YouTube">▶️</a>
+            <a href="#" class="social-link" title="Telegram">✈️</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="subjects.html">📚 All Subjects</a></li>
+            <li><a href="notes.html">📖 Study Notes</a></li>
+            <li><a href="about.html">ℹ️ About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Subjects -->
+        <div class="footer-col">
+          <h4>Subjects</h4>
+          <ul>
+            <li><a href="notes.html?subject=accountancy">📒 Accountancy</a></li>
+            <li><a href="notes.html?subject=economics">📈 Economics</a></li>
+            <li><a href="notes.html?subject=business">🏢 Business Studies</a></li>
+            <li><a href="notes.html?subject=maths">➕ Mathematics</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 EduCore. All rights reserved.</span>
+        <div style="display:flex;gap:20px;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTop" aria-label="Scroll to top">▲</button>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

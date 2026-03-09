@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="About EduCore – Learn about our mission to provide free, high-quality study notes for Class 11 and Class 12 Commerce students across India." />
+    <title>About – EduCore Smart Notes</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231a6fc4'/><text y='24' x='4' font-size='22'>📚</text></svg>" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════ HEADER ══════════════════════ -->
+    <header>
+        <div class="container">
+            <nav class="nav-inner">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">📚</div>
+                    Edu<span>Core</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="subjects.html">Subjects</a>
+                    <a href="notes.html">Notes</a>
+                    <a href="about.html" class="active">About</a>
+                </div>
+                <div id="searchWrap" style="position:relative;">
+                    <div class="nav-search">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                        <input type="text" id="searchInput" placeholder="Search notes, subjects…" autocomplete="off" />
+                    </div>
+                    <div id="searchResults" style="position:absolute;top:calc(100% + 8px);left:0;right:0;"></div>
+                </div>
+                <button class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+        <div id="mobileMenu" class="mobile-menu" style="display:none;">
+            <a href="index.html">🏠 Home</a>
+            <a href="subjects.html">📚 Subjects</a>
+            <a href="notes.html">📖 Notes</a>
+            <a href="about.html">ℹ️ About</a>
+            <div class="mobile-search">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" id="mobileSearchInput" placeholder="Search notes…" autocomplete="off" />
+            </div>
+            <div id="mobileSearchResults"></div>
+            <button class="dark-toggle" style="align-self:flex-start;margin-top:6px;"
+                aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════ PAGE HEADER ══════════════════════ -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>About</span>
+            </div>
+            <h1>ℹ️ About EduCore</h1>
+            <p>We're on a mission to make quality education free and accessible for every Commerce student in India.</p>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ ABOUT SECTION ══════════════════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Visual -->
+                <div class="about-visual animate-on-scroll">
+                    <div class="about-img-box">📚</div>
+                </div>
+
+                <!-- Content -->
+                <div class="about-content animate-on-scroll" style="animation-delay:0.1s;">
+                    <span class="badge">🎯 Our Mission</span>
+                    <h2>Making Quality Education Free for All Students</h2>
+                    <p>
+                        EduCore was founded with a single belief: every student, regardless of their background or
+                        financial situation, deserves access to high-quality study material that helps them succeed in
+                        their board exams.
+                    </p>
+                    <p>
+                        We create clean, comprehensive, NCERT-aligned notes for Class 11 and Class 12 Commerce students.
+                        Our notes are written in simple language, formatted for easy revision, and available free of
+                        cost — always.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">✅</div>
+                            <div class="about-feature-text">
+                                <strong>NCERT Curriculum Aligned</strong>
+                                <span>Every note is carefully crafted to match the latest CBSE syllabus and NCERT
+                                    textbooks.</span>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">📝</div>
+                            <div class="about-feature-text">
+                                <strong>Simple & Concise Language</strong>
+                                <span>Complex topics broken down into easy-to-understand point-wise notes for fast
+                                    revision.</span>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">📥</div>
+                            <div class="about-feature-text">
+                                <strong>Free PDF Downloads</strong>
+                                <span>Download any chapter as a PDF and study offline anywhere, anytime — completely
+                                    free.</span>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🔒</div>
+                            <div class="about-feature-text">
+                                <strong>No Sign-Up Required</strong>
+                                <span>Access all notes instantly, no registration, no paywall, no annoying ads.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ STATS ══════════════════════ -->
+    <section class="section" style="background:var(--hero-grad-1); padding-top:0;">
+        <div class="container">
+            <div class="text-center animate-on-scroll" style="margin-bottom:40px;">
+                <span class="badge">📊 By the Numbers</span>
+                <h2 class="section-title">EduCore at a Glance</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll" style="animation-delay:0.04s;">
+                    <span class="stat-num">4+</span>
+                    <span class="stat-label">Subjects Covered</span>
+                </div>
+                <div class="stat-card animate-on-scroll" style="animation-delay:0.08s;">
+                    <span class="stat-num">50+</span>
+                    <span class="stat-label">Chapters Available</span>
+                </div>
+                <div class="stat-card animate-on-scroll" style="animation-delay:0.12s;">
+                    <span class="stat-num">10K+</span>
+                    <span class="stat-label">Students Helped</span>
+                </div>
+                <div class="stat-card animate-on-scroll" style="animation-delay:0.16s;">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">Free Forever</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ WHAT WE OFFER ══════════════════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center animate-on-scroll">
+                <span class="badge">🌟 What We Offer</span>
+                <h2 class="section-title">Features Built for Students</h2>
+                <p class="section-subtitle">Every feature on EduCore is designed with one goal in mind — your academic
+                    success.</p>
+            </div>
+
+            <div
+                style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; margin-top:16px;">
+                <div class="chapter-card animate-on-scroll" style="animation-delay:0.04s;">
+                    <div style="font-size:2rem;margin-bottom:12px;">🔍</div>
+                    <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;">
+                        Smart Search</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);">Quickly find any chapter or subject using our
+                        instant search bar available on every page.</p>
+                </div>
+                <div class="chapter-card animate-on-scroll" style="animation-delay:0.08s;">
+                    <div style="font-size:2rem;margin-bottom:12px;">🌙</div>
+                    <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;">
+                        Dark Mode</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);">Switch between light and dark themes for a
+                        comfortable reading experience, day or night.</p>
+                </div>
+                <div class="chapter-card animate-on-scroll" style="animation-delay:0.12s;">
+                    <div style="font-size:2rem;margin-bottom:12px;">📱</div>
+                    <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;">
+                        Mobile Friendly</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);">Fully responsive design so you can study
+                        comfortably on your phone, tablet, or laptop.</p>
+                </div>
+                <div class="chapter-card animate-on-scroll" style="animation-delay:0.16s;">
+                    <div style="font-size:2rem;margin-bottom:12px;">📖</div>
+                    <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;">
+                        Read Online</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);">Open any chapter directly in your browser
+                        using our built-in reader — no app required.</p>
+                </div>
+                <div class="chapter-card animate-on-scroll" style="animation-delay:0.20s;">
+                    <div style="font-size:2rem;margin-bottom:12px;">📥</div>
+                    <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;">
+                        PDF Downloads</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);">Download notes as PDFs, save them to your
+                        device, and study offline during exam prep.</p>
+                </div>
+                <div class="chapter-card animate-on-scroll" style="animation-delay:0.24s;">
+                    <div style="font-size:2rem;margin-bottom:12px;">🏷️</div>
+                    <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;">
+                        Chapter Tags</h3>
+                    <p style="font-size:0.88rem;color:var(--text-muted);">Every chapter is tagged by class, subject, and
+                        topic making it easy to find what you need.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════ FOOTER ══════════════════════ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="color:#fff;">
+                        <div class="logo-icon">📚</div>Edu<span>Core</span>
+                    </a>
+                    <p>Smart, free, and comprehensive study notes for Class 11 &amp; 12 Commerce students.</p>
+                    <div class="social-links" style="margin-top:18px;">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">▶️</a>
+                        <a href="#" class="social-link">✈️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">🏠 Home</a></li>
+                        <li><a href="subjects.html">📚 All Subjects</a></li>
+                        <li><a href="notes.html">📖 Notes</a></li>
+                        <li><a href="about.html">ℹ️ About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Subjects</h4>
+                    <ul>
+                        <li><a href="notes.html?subject=accountancy">📒 Accountancy</a></li>
+                        <li><a href="notes.html?subject=economics">📈 Economics</a></li>
+                        <li><a href="notes.html?subject=business">🏢 Business Studies</a></li>
+                        <li><a href="notes.html?subject=maths">➕ Mathematics</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 EduCore. All rights reserved.</span>
+                <div style="display:flex;gap:20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTop" aria-label="Scroll to top">▲</button>
+
+    <script src="js/main.js"></script>
+    <script>
+        function handleContact(e) {
+            e.preventDefault();
+            e.target.reset();
+            window.showToast("✅ Message sent! We'll get back to you soon.");
+        }
+    </script>
+</body>
+
+</html>

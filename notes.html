@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Chapter-wise study notes for Accountancy, Economics, Business Studies and Mathematics for Class 11 and 12. Download PDFs or read online on EduCore." />
+    <title>Notes – EduCore Smart Notes</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231a6fc4'/><text y='24' x='4' font-size='22'>📚</text></svg>" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════ HEADER ══════════════════════ -->
+    <header>
+        <div class="container">
+            <nav class="nav-inner">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">📚</div>
+                    Edu<span>Core</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="subjects.html">Subjects</a>
+                    <a href="notes.html" class="active">Notes</a>
+                    <a href="about.html">About</a>
+                </div>
+                <div id="searchWrap" style="position:relative;">
+                    <div class="nav-search">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                        <input type="text" id="searchInput" placeholder="Search notes, subjects…" autocomplete="off" />
+                    </div>
+                    <div id="searchResults" style="position:absolute;top:calc(100% + 8px);left:0;right:0;"></div>
+                </div>
+                <button class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+        <div id="mobileMenu" class="mobile-menu" style="display:none;">
+            <a href="index.html">🏠 Home</a>
+            <a href="subjects.html">📚 Subjects</a>
+            <a href="notes.html">📖 Notes</a>
+            <a href="about.html">ℹ️ About</a>
+            <div class="mobile-search">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" id="mobileSearchInput" placeholder="Search notes…" autocomplete="off" />
+            </div>
+            <div id="mobileSearchResults"></div>
+            <button class="dark-toggle" style="align-self:flex-start;margin-top:6px;"
+                aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════ PAGE HEADER ══════════════════════ -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <a href="subjects.html">Subjects</a>
+                <span>›</span>
+                <span>Notes</span>
+            </div>
+            <h1>📖 Chapter-Wise Notes</h1>
+            <p>Select a subject from the sidebar and jump to any chapter. Download PDFs or read notes online instantly.
+            </p>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════ NOTES LAYOUT ══════════════════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="notes-layout">
+
+                <!-- ─── SIDEBAR ─── -->
+                <aside class="notes-sidebar">
+                    <div class="sidebar-title">📚 Subjects</div>
+
+                    <!-- Accountancy -->
+                    <button class="sidebar-subject-btn active" data-target="acc-chapters">
+                        📒 Accountancy <span style="margin-left:auto;">▾</span>
+                    </button>
+                    <div class="chapter-list open" id="acc-chapters">
+                        <a href="#acc-ch1" class="sidebar-chapter-link active" data-chapter="acc-ch1">Ch 1: Intro to
+                            Accounting</a>
+                        <a href="#acc-ch2" class="sidebar-chapter-link" data-chapter="acc-ch2">Ch 2: Accounting
+                            Principles</a>
+                        <a href="#acc-ch3" class="sidebar-chapter-link" data-chapter="acc-ch3">Ch 3: Recording
+                            Transactions</a>
+                        <a href="#acc-ch4" class="sidebar-chapter-link" data-chapter="acc-ch4">Ch 4: Bank
+                            Reconciliation</a>
+                        <a href="#acc-ch5" class="sidebar-chapter-link" data-chapter="acc-ch5">Ch 5: Depreciation</a>
+                    </div>
+
+                    <!-- Economics -->
+                    <button class="sidebar-subject-btn" data-target="eco-chapters" style="margin-top:8px;">
+                        📈 Economics <span style="margin-left:auto;">▾</span>
+                    </button>
+                    <div class="chapter-list" id="eco-chapters">
+                        <a href="#eco-ch1" class="sidebar-chapter-link" data-chapter="eco-ch1">Ch 1: Intro to
+                            Economics</a>
+                        <a href="#eco-ch2" class="sidebar-chapter-link" data-chapter="eco-ch2">Ch 2: Theory of
+                            Demand</a>
+                        <a href="#eco-ch3" class="sidebar-chapter-link" data-chapter="eco-ch3">Ch 3: Theory of
+                            Supply</a>
+                        <a href="#eco-ch4" class="sidebar-chapter-link" data-chapter="eco-ch4">Ch 4: Market
+                            Equilibrium</a>
+                    </div>
+
+                    <!-- Business Studies -->
+                    <button class="sidebar-subject-btn" data-target="bst-chapters" style="margin-top:8px;">
+                        🏢 Business Studies <span style="margin-left:auto;">▾</span>
+                    </button>
+                    <div class="chapter-list" id="bst-chapters">
+                        <a href="#bst-ch1" class="sidebar-chapter-link" data-chapter="bst-ch1">Ch 1: Nature of
+                            Business</a>
+                        <a href="#bst-ch2" class="sidebar-chapter-link" data-chapter="bst-ch2">Ch 2: Business
+                            Finance</a>
+                        <a href="#bst-ch3" class="sidebar-chapter-link" data-chapter="bst-ch3">Ch 3: Marketing
+                            Management</a>
+                    </div>
+
+                    <!-- Mathematics -->
+                    <button class="sidebar-subject-btn" data-target="math-chapters" style="margin-top:8px;">
+                        ➕ Mathematics <span style="margin-left:auto;">▾</span>
+                    </button>
+                    <div class="chapter-list" id="math-chapters">
+                        <a href="#math-ch1" class="sidebar-chapter-link" data-chapter="math-ch1">Ch 1: Sets</a>
+                        <a href="#math-ch2" class="sidebar-chapter-link" data-chapter="math-ch2">Ch 2: Relations &
+                            Functions</a>
+                        <a href="#math-ch3" class="sidebar-chapter-link" data-chapter="math-ch3">Ch 3: Trigonometric
+                            Functions</a>
+                    </div>
+
+                    <!-- Download All -->
+                    <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--border);">
+                        <button class="btn btn-accent btn-sm" style="width:100%; justify-content:center;"
+                            onclick="showToast('📦 Preparing all notes for download...')">
+                            📥 Download All PDFs
+                        </button>
+                    </div>
+                </aside>
+
+                <!-- ─── CHAPTER CONTENT ─── -->
+                <div class="chapters-content">
+
+                    <!-- ═══ ACCOUNTANCY ═══ -->
+                    <div style="margin-bottom:36px;">
+                        <div style="display:flex;align-items:center;gap:14px;margin-bottom:24px;">
+                            <div style="font-size:2rem;">📒</div>
+                            <div>
+                                <h2
+                                    style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text-main);">
+                                    Accountancy</h2>
+                                <p style="font-size:0.88rem;color:var(--text-muted);">Class 11 &amp; 12 · 5 Chapters ·
+                                    NCERT Aligned</p>
+                            </div>
+                        </div>
+
+                        <!-- Chapter 1 -->
+                        <div class="chapter-card animate-on-scroll" id="acc-ch1">
+                            <div class="chapter-header">
+                                <div class="chapter-num">01</div>
+                                <div class="chapter-info">
+                                    <h3>Introduction to Accounting</h3>
+                                    <p>Meaning, objectives, advantages and limitations of accounting. Users of
+                                        accounting information, basic terms: assets, liabilities, capital, revenue, and
+                                        expenses.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Accountancy</span>
+                                <span class="chapter-tag">Basics</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Introduction to Accounting">
+                                    📥 Download PDF
+                                </button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 1: Introduction to Accounting"
+                                    data-subject="Accountancy – Class 11" data-content="
+                  <div class='note-content'>
+                    <h3>What is Accounting?</h3>
+                    <p>Accounting is the process of recording, classifying, summarising, analysing, and communicating financial information of a business to its users so they can make informed decisions.</p>
+                    <h3>Objectives of Accounting</h3>
+                    <ul>
+                      <li>To keep systematic records of all financial transactions.</li>
+                      <li>To ascertain the profit or loss of the business during a period.</li>
+                      <li>To show the financial position (assets and liabilities) of the business.</li>
+                      <li>To provide information for legal and tax compliance.</li>
+                    </ul>
+                    <h3>Basic Accounting Terms</h3>
+                    <ul>
+                      <li><strong>Assets:</strong> Resources owned by a business (e.g., machinery, cash).</li>
+                      <li><strong>Liabilities:</strong> Amounts owed by a business to outsiders.</li>
+                      <li><strong>Capital:</strong> The owner's investment in the business.</li>
+                      <li><strong>Revenue:</strong> Income earned from business operations.</li>
+                      <li><strong>Expenses:</strong> Costs incurred to earn revenue.</li>
+                    </ul>
+                    <h3>Golden Rules of Accounting</h3>
+                    <ul>
+                      <li>Personal Account: Debit the receiver, Credit the giver.</li>
+                      <li>Real Account: Debit what comes in, Credit what goes out.</li>
+                      <li>Nominal Account: Debit all expenses/losses, Credit all incomes/gains.</li>
+                    </ul>
+                  </div>">
+                                    📖 Read Online
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Chapter 2 -->
+                        <div class="chapter-card animate-on-scroll" id="acc-ch2" style="animation-delay:0.06s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num">02</div>
+                                <div class="chapter-info">
+                                    <h3>Accounting Principles</h3>
+                                    <p>Generally Accepted Accounting Principles (GAAP), conventions and concepts:
+                                        entity, money measurement, going concern, matching, accrual, and consistency.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Accountancy</span>
+                                <span class="chapter-tag">GAAP</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Accounting Principles">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 2: Accounting Principles"
+                                    data-subject="Accountancy – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <!-- Chapter 3 -->
+                        <div class="chapter-card animate-on-scroll" id="acc-ch3" style="animation-delay:0.1s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num">03</div>
+                                <div class="chapter-info">
+                                    <h3>Recording of Transactions</h3>
+                                    <p>Journals, ledgers, and subsidiary books. Rules of debit and credit, books of
+                                        original entry, posting to ledger accounts, balancing of accounts.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Accountancy</span>
+                                <span class="chapter-tag">Journal</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Recording Transactions">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 3: Recording of Transactions"
+                                    data-subject="Accountancy – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <!-- Chapter 4 -->
+                        <div class="chapter-card animate-on-scroll" id="acc-ch4" style="animation-delay:0.14s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num">04</div>
+                                <div class="chapter-info">
+                                    <h3>Bank Reconciliation Statement</h3>
+                                    <p>Meaning and need for BRS. Causes of difference between cash book and passbook
+                                        balance. Preparation of bank reconciliation statement.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Accountancy</span>
+                                <span class="chapter-tag">BRS</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Bank Reconciliation Statement">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 4: Bank Reconciliation Statement"
+                                    data-subject="Accountancy – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <!-- Chapter 5 -->
+                        <div class="chapter-card animate-on-scroll" id="acc-ch5" style="animation-delay:0.18s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num">05</div>
+                                <div class="chapter-info">
+                                    <h3>Depreciation, Provisions and Reserves</h3>
+                                    <p>Meaning and causes of depreciation. Methods: Straight Line Method (SLM) and
+                                        Written Down Value (WDV). Provisions and reserves.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Accountancy</span>
+                                <span class="chapter-tag">Depreciation</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Depreciation">📥
+                                    Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 5: Depreciation, Provisions and Reserves"
+                                    data-subject="Accountancy – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ═══ ECONOMICS ═══ -->
+                    <div style="margin-bottom:36px;">
+                        <div
+                            style="display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-top:24px;border-top:2px solid var(--border);">
+                            <div style="font-size:2rem;">📈</div>
+                            <div>
+                                <h2
+                                    style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text-main);">
+                                    Economics</h2>
+                                <p style="font-size:0.88rem;color:var(--text-muted);">Class 11 &amp; 12 · 4 Chapters ·
+                                    NCERT Aligned</p>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="eco-ch1">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#16a34a,#22c55e);">01
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Introduction to Economics</h3>
+                                    <p>Meaning of economics, scarcity and choice, central problems of an economy,
+                                        production possibility curve, and economic systems.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Economics</span>
+                                <span class="chapter-tag">Basics</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Introduction to Economics">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 1: Introduction to Economics"
+                                    data-subject="Economics – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="eco-ch2" style="animation-delay:0.06s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#16a34a,#22c55e);">02
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Theory of Demand</h3>
+                                    <p>Meaning of demand, law of demand, demand curve, factors affecting demand,
+                                        elasticity of demand, and types of demand.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 12</span>
+                                <span class="chapter-tag">Microeconomics</span>
+                                <span class="chapter-tag">Demand</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Theory of Demand">📥
+                                    Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 2: Theory of Demand" data-subject="Economics – Class 12">📖
+                                    Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="eco-ch3" style="animation-delay:0.10s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#16a34a,#22c55e);">03
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Theory of Supply</h3>
+                                    <p>Meaning of supply, law of supply, supply curve, factors affecting supply, price
+                                        elasticity of supply, and producer surplus.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 12</span>
+                                <span class="chapter-tag">Microeconomics</span>
+                                <span class="chapter-tag">Supply</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Theory of Supply">📥
+                                    Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 3: Theory of Supply" data-subject="Economics – Class 12">📖
+                                    Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="eco-ch4" style="animation-delay:0.14s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#16a34a,#22c55e);">04
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Market Equilibrium</h3>
+                                    <p>Equilibrium price and quantity, effects of change in demand and supply, price
+                                        ceiling, price floor, and consumer/producer surplus.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 12</span>
+                                <span class="chapter-tag">Microeconomics</span>
+                                <span class="chapter-tag">Market</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Market Equilibrium">📥
+                                    Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 4: Market Equilibrium" data-subject="Economics – Class 12">📖
+                                    Read Online</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ═══ BUSINESS STUDIES ═══ -->
+                    <div style="margin-bottom:36px;">
+                        <div
+                            style="display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-top:24px;border-top:2px solid var(--border);">
+                            <div style="font-size:2rem;">🏢</div>
+                            <div>
+                                <h2
+                                    style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text-main);">
+                                    Business Studies</h2>
+                                <p style="font-size:0.88rem;color:var(--text-muted);">Class 11 &amp; 12 · 3 Chapters ·
+                                    NCERT Aligned</p>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="bst-ch1">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#d97706,#f59e0b);">01
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Nature of Business</h3>
+                                    <p>Concept and characteristics of business. Classification of business activities,
+                                        objectives of business, and business risks.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Business Studies</span>
+                                <span class="chapter-tag">Fundamentals</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Nature of Business">📥
+                                    Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 1: Nature of Business"
+                                    data-subject="Business Studies – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="bst-ch2" style="animation-delay:0.06s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#d97706,#f59e0b);">02
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Business Finance</h3>
+                                    <p>Meaning and importance of finance. Financial planning, capital structure, fixed
+                                        and working capital, sources of funds.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 12</span>
+                                <span class="chapter-tag">Business Studies</span>
+                                <span class="chapter-tag">Finance</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Business Finance">📥
+                                    Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 2: Business Finance"
+                                    data-subject="Business Studies – Class 12">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="bst-ch3" style="animation-delay:0.10s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#d97706,#f59e0b);">03
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Marketing Management</h3>
+                                    <p>Concept of marketing, marketing mix (4 Ps), product life cycle, channels of
+                                        distribution, promotion mix and marketing strategies.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 12</span>
+                                <span class="chapter-tag">Business Studies</span>
+                                <span class="chapter-tag">Marketing</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Marketing Management">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 3: Marketing Management"
+                                    data-subject="Business Studies – Class 12">📖 Read Online</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ═══ MATHEMATICS ═══ -->
+                    <div>
+                        <div
+                            style="display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-top:24px;border-top:2px solid var(--border);">
+                            <div style="font-size:2rem;">➕</div>
+                            <div>
+                                <h2
+                                    style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text-main);">
+                                    Mathematics</h2>
+                                <p style="font-size:0.88rem;color:var(--text-muted);">Class 11 &amp; 12 · 3 Chapters ·
+                                    NCERT Aligned</p>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="math-ch1">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">01
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Sets</h3>
+                                    <p>Concept of sets, representation of sets, types of sets, subsets, power set, Venn
+                                        diagrams, operations on sets, and De Morgan's laws.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Mathematics</span>
+                                <span class="chapter-tag">Sets</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download" data-chapter="Sets">📥 Download
+                                    PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online" data-chapter="Chapter 1: Sets"
+                                    data-subject="Mathematics – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="math-ch2" style="animation-delay:0.06s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">02
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Relations and Functions</h3>
+                                    <p>Ordered pairs, cartesian product, domain, co-domain, range, types of relations,
+                                        types of functions, graphs of functions.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Mathematics</span>
+                                <span class="chapter-tag">Functions</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Relations and Functions">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 2: Relations and Functions"
+                                    data-subject="Mathematics – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+
+                        <div class="chapter-card animate-on-scroll" id="math-ch3" style="animation-delay:0.10s;">
+                            <div class="chapter-header">
+                                <div class="chapter-num" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">03
+                                </div>
+                                <div class="chapter-info">
+                                    <h3>Trigonometric Functions</h3>
+                                    <p>Angles and their measures, trigonometric functions, trigonometric identities,
+                                        graphs of trigonometric functions, and inverse trig functions.</p>
+                                </div>
+                            </div>
+                            <div class="chapter-tags">
+                                <span class="chapter-tag">Class 11</span>
+                                <span class="chapter-tag">Mathematics</span>
+                                <span class="chapter-tag">Trigonometry</span>
+                            </div>
+                            <div class="chapter-actions">
+                                <button class="btn btn-primary btn-sm btn-download"
+                                    data-chapter="Trigonometric Functions">📥 Download PDF</button>
+                                <button class="btn btn-outline btn-sm btn-read-online"
+                                    data-chapter="Chapter 3: Trigonometric Functions"
+                                    data-subject="Mathematics – Class 11">📖 Read Online</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /chapters-content -->
+            </div><!-- /notes-layout -->
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FOOTER ══════════════════════ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="color:#fff;">
+                        <div class="logo-icon">📚</div>Edu<span>Core</span>
+                    </a>
+                    <p>Smart, free, and comprehensive study notes for Class 11 &amp; 12 Commerce students.</p>
+                    <div class="social-links" style="margin-top:18px;">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">▶️</a>
+                        <a href="#" class="social-link">✈️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">🏠 Home</a></li>
+                        <li><a href="subjects.html">📚 All Subjects</a></li>
+                        <li><a href="notes.html">📖 Notes</a></li>
+                        <li><a href="about.html">ℹ️ About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Subjects</h4>
+                    <ul>
+                        <li><a href="notes.html?subject=accountancy">📒 Accountancy</a></li>
+                        <li><a href="notes.html?subject=economics">📈 Economics</a></li>
+                        <li><a href="notes.html?subject=business">🏢 Business Studies</a></li>
+                        <li><a href="notes.html?subject=maths">➕ Mathematics</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 EduCore. All rights reserved.</span>
+                <div style="display:flex;gap:20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Read Online Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose">✕</button>
+            <h2 id="modalTitle">Chapter Title</h2>
+            <p class="modal-subject" id="modalSubject">Subject Name</p>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <button id="scrollTop" aria-label="Scroll to top">▲</button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
